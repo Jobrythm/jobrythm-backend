@@ -1,3 +1,6 @@
+> **This repository is archived.** Jobrythm was rewritten; the current source is at
+> **[Jobrythm/jobrythm-app](https://github.com/Jobrythm/jobrythm-app)**. This code is no longer maintained.
+
 ﻿# Jobrythm Backend
 
 Professional Job Management SaaS for small businesses and tradespeople.
